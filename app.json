@@ -1,0 +1,20 @@
+{
+  "apps": [
+    {
+      "appId": 1,
+      "appName": "ResumeMaker",
+      "appLogo": "logos/resumemaker.png",
+      "appUrl": "https://play.google.com/store/apps/details?id=com.kandoji.resumemaker",
+      "appDescription": "ResumeMaker is a resume builder app that helps you create professional resumes in minutes.",
+      "appVersion": "1.0.0"
+    },
+    {
+      "appId": 2,
+      "appName": "MedTimo",
+      "appLogo": "logos/medtimo.png",
+      "appUrl": "https://play.google.com/store/apps/details?id=YOUR_MEDTIMO_PACKAGE_NAME",
+      "appDescription": "MedTimo is a medication reminder app that helps you manage your medications and stay on track with your health goals.",
+      "appVersion": "1.0.0"
+    }
+  ]
+}
